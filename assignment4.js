@@ -3,10 +3,34 @@
 // This file contains four JavaScript functions and their tests.
 
 // Function 1: Find the maximum of three numbers
+function calculateMax(a, b, c) {
+    let largest = a;
 
+    if (b > largest) {
+        largest = b;
+    }
+
+    if (c > largest) {
+        largest = c;
+    }
+
+    return largest;
+}
 
 // Function 2: Find the minimum of three numbers
+function calculateMin(a, b, c) {
+    let smallest = a;
 
+    if (b < smallest) {
+        smallest = b;
+    }
+
+    if (c < smallest) {
+        smallest = c;
+    }
+
+    return smallest;
+}
 
 // Function 3: Add an article before a word
 
@@ -14,7 +38,21 @@
 // Function 4: Count occurrences of a letter
 
 
-// Function tests
+// Maximum function tests
+console.log("Maximum test 1: Expected 31, Actual:", calculateMax(13, 31, 26));
+console.log("Maximum test 2: Expected 8, Actual:", calculateMax(8, 3, 5));
+console.log("Maximum test 3: Expected 12, Actual:", calculateMax(4, 6, 12));
+console.log("Maximum test 4: Expected 7, Actual:", calculateMax(7, 7, 2));
+console.log("Maximum test 5: Expected -3, Actual:", calculateMax(-8, -3, -6));
+console.log("Maximum test 6: Expected 4, Actual:", calculateMax(4, 4, 4));
+console.log("Maximum test 7: Expected 0, Actual:", calculateMax(-5, 0, -2));
 
-
+// Minimum function tests
+console.log("Minimum test 1: Expected 13, Actual:", calculateMin(13, 31, 26));
+console.log("Minimum test 2: Expected 3, Actual:", calculateMin(8, 3, 5));
+console.log("Minimum test 3: Expected 2, Actual:", calculateMin(4, 6, 2));
+console.log("Minimum test 4: Expected 2, Actual:", calculateMin(7, 7, 2));
+console.log("Minimum test 5: Expected -8, Actual:", calculateMin(-8, -3, -6));
+console.log("Minimum test 6: Expected 4, Actual:", calculateMin(4, 4, 4));
+console.log("Minimum test 7: Expected 2, Actual:", calculateMin(2, 9, 2));
 // AI learning and research references
