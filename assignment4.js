@@ -4,6 +4,7 @@
 
 // Function 1: Find the maximum of three numbers
 function calculateMax(a, b, c) {
+    // Start with the first number so negative numbers are handled correctly.
     let largest = a;
 
     if (b > largest) {
@@ -19,6 +20,7 @@ function calculateMax(a, b, c) {
 
 // Function 2: Find the minimum of three numbers
 function calculateMin(a, b, c) {
+    // Start with the first number so the result is always based on the supplied values.
     let smallest = a;
 
     if (b < smallest) {
@@ -34,6 +36,7 @@ function calculateMin(a, b, c) {
 
 // Function 3: Add an article before a word
 function addArticle(word) {
+    // Convert only the first letter to lowercase for comparison, preserving the original word.
     let firstLetter = word[0].toLowerCase();
 
     if (firstLetter === "a" || firstLetter === "e" || firstLetter === "i" || firstLetter === "o" || firstLetter === "u") {
@@ -47,12 +50,14 @@ function addArticle(word) {
 function checkForCharOccurrence(text, letter) {
     let count = 0;
 
+    // Examine each character using its index and count exact, case-sensitive matches.
     for (let i = 0; i < text.length; i++) {
         if (text[i] === letter) {
             count++;
         }
     }
 
+    // Return the total after examining the entire string.
     return count;
 }
 
@@ -93,3 +98,23 @@ console.log("Letter count test 6: Expected 0, Actual:", checkForCharOccurrence("
 console.log("Letter count test 7: Expected 2, Actual:", checkForCharOccurrence("AaA", "A"));
 console.log("Letter count test 8: Expected 1, Actual:", checkForCharOccurrence("x", "x"));
 // AI learning and research references
+// I used ChatGPT to explain programming concepts, organize the assignment,
+// research string operations, and review my code for errors.
+// I wrote my own four function implementations using the concepts learned.
+// I checked my understanding by testing the functions with the assignment's
+// sample inputs and additional inputs, comparing expected and actual results.
+
+// Learning references:
+// CNIB AI Apprenticeship, Weeks 7 and 8 lesson notes and practice files.
+
+// MDN - Conditional statements:
+// https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Conditionals
+
+// MDN - Useful string methods, including indexing, length, slicing and case conversion:
+// https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Useful_string_methods
+
+// MDN - Loops and iteration:
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
+
+// MDN - Return statements:
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return
