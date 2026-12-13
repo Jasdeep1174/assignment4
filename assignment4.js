@@ -33,7 +33,15 @@ function calculateMin(a, b, c) {
 }
 
 // Function 3: Add an article before a word
+function addArticle(word) {
+    let firstLetter = word[0].toLowerCase();
 
+    if (firstLetter === "a" || firstLetter === "e" || firstLetter === "i" || firstLetter === "o" || firstLetter === "u") {
+        return "an " + word;
+    }
+
+    return "a " + word;
+}
 
 // Function 4: Count occurrences of a letter
 
@@ -55,4 +63,13 @@ console.log("Minimum test 4: Expected 2, Actual:", calculateMin(7, 7, 2));
 console.log("Minimum test 5: Expected -8, Actual:", calculateMin(-8, -3, -6));
 console.log("Minimum test 6: Expected 4, Actual:", calculateMin(4, 4, 4));
 console.log("Minimum test 7: Expected 2, Actual:", calculateMin(2, 9, 2));
+
+// Article function tests
+console.log("Article test 1: Expected an egg, Actual:", addArticle("egg"));
+console.log("Article test 2: Expected a car, Actual:", addArticle("car"));
+console.log("Article test 3: Expected an Apple, Actual:", addArticle("Apple"));
+console.log("Article test 4: Expected a Book, Actual:", addArticle("Book"));
+console.log("Article test 5: Expected an umbrella, Actual:", addArticle("umbrella"));
+console.log("Article test 6: Expected an island, Actual:", addArticle("island"));
+console.log("Article test 7: Expected an Orange, Actual:", addArticle("Orange"));
 // AI learning and research references
