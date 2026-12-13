@@ -44,7 +44,17 @@ function addArticle(word) {
 }
 
 // Function 4: Count occurrences of a letter
+function checkForCharOccurrence(text, letter) {
+    let count = 0;
 
+    for (let i = 0; i < text.length; i++) {
+        if (text[i] === letter) {
+            count++;
+        }
+    }
+
+    return count;
+}
 
 // Maximum function tests
 console.log("Maximum test 1: Expected 31, Actual:", calculateMax(13, 31, 26));
@@ -72,4 +82,14 @@ console.log("Article test 4: Expected a Book, Actual:", addArticle("Book"));
 console.log("Article test 5: Expected an umbrella, Actual:", addArticle("umbrella"));
 console.log("Article test 6: Expected an island, Actual:", addArticle("island"));
 console.log("Article test 7: Expected an Orange, Actual:", addArticle("Orange"));
+
+// Letter count function tests
+console.log("Letter count test 1: Expected 4, Actual:", checkForCharOccurrence("mississippi", "s"));
+console.log("Letter count test 2: Expected 3, Actual:", checkForCharOccurrence("banana", "a"));
+console.log("Letter count test 3: Expected 0, Actual:", checkForCharOccurrence("hello", "z"));
+console.log("Letter count test 4: Expected 2, Actual:", checkForCharOccurrence("Apple", "p"));
+console.log("Letter count test 5: Expected 1, Actual:", checkForCharOccurrence("AaA", "a"));
+console.log("Letter count test 6: Expected 0, Actual:", checkForCharOccurrence("", "a"));
+console.log("Letter count test 7: Expected 2, Actual:", checkForCharOccurrence("AaA", "A"));
+console.log("Letter count test 8: Expected 1, Actual:", checkForCharOccurrence("x", "x"));
 // AI learning and research references
